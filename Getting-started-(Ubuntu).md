@@ -27,3 +27,5 @@ Now run replay.
 For TDDD92 use:
 
 `./bin/replay -e ~/StarCraftII/Versions/Base69232/SC2_x64`
+
+**NOTE:** This won't work until you modify the code to point to your replay folder. See [Modifying the code](https://github.com/Kal-Elx/s2client-api/wiki/Modifying-the-code).
