@@ -14,3 +14,5 @@ The following perspectives are available:
 * 2 = Player 2's perspective
 
 Now modify the class Replay to collect the information you are interested in. Consult the [documentation](https://blizzard.github.io/s2client-api/classsc2_1_1_observation_interface.html) for ObservationInterface for help.
+
+You can modify the function `IgnoreReplay()` to filter out replays.
