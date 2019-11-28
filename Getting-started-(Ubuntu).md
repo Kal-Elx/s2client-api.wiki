@@ -7,6 +7,7 @@ Download a headless version of SC2 from https://github.com/Blizzard/s2client-pro
 Download replays from for example:
 * https://liquipedia.net/starcraft2/Replay_Websites
 * https://github.com/Blizzard/s2client-proto#replay-packs
+**NOTE:** Your SC2 version must be the same as the version of your replays.
 
 For TDDD92 you can use this [drive](https://drive.google.com/file/d/1ODFignUNLEBHpUCOey4wPSuewNBub7m4/view?fbclid=IwAR0K_rWIgo6nrvTMWqLvudQx__ZruLiyob2OgfxyoIsrHVykaPrsSDJr5NQ) which is just replays of Terran vs Terran (credit Ludvig Fors).
 
