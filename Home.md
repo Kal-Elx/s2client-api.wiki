@@ -4,4 +4,4 @@ This repository is forked from a pull request to the original s2client-api which
 
 This repository was developed for the course TDDD92 at Linköping University but can be used by anyone who's interested in extracting data from replays.
 
-Thanks to Ludvig Fors who's been an essential part in helping me create this repository!
+Thanks to Ludvig Fors who has been an essential part in helping me create this repository!
